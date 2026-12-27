@@ -1,45 +1,75 @@
+# 🐚 Minishell — Unix Shell Implementation
 
-# 🐚 Minishell — Desarrollo de una Shell Unix
+<p align="center">
+  <strong>Implementación de una shell inspirada en Bash, desarrollada desde cero en C.</strong>
+  <br>
+  Proyecto del cursus de 42 Fundación Telefónica.
+</p>
 
-**Implementación desde cero de una shell inspirada en Bash, desarrollada en C como parte del programa formativo de 42 Fundación Telefónica.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue?style=flat-square&logo=c" />
+  <img src="https://img.shields.io/badge/Platform-Linux-orange?style=flat-square&logo=linux" />
+  <img src="https://img.shields.io/badge/Build-Makefile-lightgrey?style=flat-square&logo=gnu" />
+  <img src="https://img.shields.io/badge/School-42-black?style=flat-square" />
+</p>
 
-Minishell es un intérprete de comandos diseñado para reproducir las funcionalidades fundamentales de una terminal Bash en sistemas Linux. El proyecto profundiza en el funcionamiento interno de una shell, abordando desde el análisis y procesamiento de comandos hasta la gestión de procesos, descriptores de archivos y señales del sistema.
+---
 
-Desarrollado íntegramente en **C**, este proyecto permite poner en práctica conceptos fundamentales de programación de bajo nivel y administración de sistemas Unix.
+## 📖 Descripción
 
-## 🚀 Funcionalidades principales
+**Minishell** es un intérprete de comandos desarrollado en C que reproduce las funcionalidades fundamentales de una shell Unix, tomando Bash como referencia.
 
-Minishell implementa las siguientes funcionalidades:
+El proyecto consiste en comprender e implementar desde cero el funcionamiento interno de una terminal: desde la interpretación de las instrucciones introducidas por el usuario hasta la creación y gestión de procesos, la comunicación entre ellos y el control de los recursos del sistema.
 
-- **Ejecución de comandos:** ejecución de programas del sistema mediante rutas absolutas, relativas o búsqueda en las variables de entorno.
-- **Tuberías (Pipes):** conexión de varios comandos, permitiendo transmitir la salida de un proceso como entrada de otro.
-- **Redirecciones:** gestión de entrada (`<`), salida (`>`), escritura en modo añadido (`>>`) y heredoc (`<<`).
-- **Comandos internos (Built-ins):** implementación de comandos esenciales como `echo`, `cd`, `pwd`, `export`, `unset`, `env` y `exit`.
-- **Historial de comandos:** navegación por los comandos ejecutados anteriormente mediante las teclas de dirección.
-- **Gestión de señales:** tratamiento de señales como `SIGINT` y `SIGQUIT` para reproducir el comportamiento de una terminal.
-- **Variables de entorno:** gestión y expansión de variables de entorno.
-- **Análisis de comandos:** procesamiento de la entrada del usuario, separación de instrucciones y tratamiento de comillas y caracteres especiales.
+A través de este desarrollo se trabajan conceptos fundamentales de programación de bajo nivel, arquitectura de sistemas Unix y gestión de procesos.
 
-## 🛠️ Tecnologías y conocimientos aplicados
+## 🚀 Funcionalidades
 
-| Tecnología | Aplicación |
+Minishell incorpora las siguientes características:
+
+| Funcionalidad | Descripción |
 |---|---|
-| **C** | Lenguaje principal de desarrollo |
-| **Linux / Unix** | Entorno de ejecución |
-| **Bash** | Referencia para el comportamiento de la shell |
-| **Makefile** | Automatización de la compilación |
-| **Git / GitHub** | Control de versiones y trabajo colaborativo |
+| **Ejecución de comandos** | Ejecución de programas mediante rutas absolutas, relativas o búsqueda en el `PATH`. |
+| **Pipes (`\|`)** | Comunicación entre procesos, conectando la salida de un comando con la entrada del siguiente. |
+| **Redirecciones** | Entrada (`<`), salida (`>`), append (`>>`) y heredoc (`<<`). |
+| **Built-ins** | Implementación de `echo`, `cd`, `pwd`, `export`, `unset`, `env` y `exit`. |
+| **Historial** | Navegación por comandos anteriores mediante las teclas de dirección. |
+| **Señales** | Gestión de `SIGINT` y `SIGQUIT`, reproduciendo el comportamiento de Bash. |
+| **Variables de entorno** | Gestión y expansión de variables de entorno. |
+| **Parsing** | Análisis de comandos, tokenización y tratamiento de comillas y caracteres especiales. |
 
-### Conceptos de programación trabajados
+## 🛠️ Tecnologías
 
-- Creación y gestión de procesos (`fork`, `execve`, `wait`).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,linux,bash,git,github" />
+</p>
+
+- **C:** lenguaje principal de desarrollo.
+- **Linux / Unix:** entorno de desarrollo y ejecución.
+- **Bash:** referencia para la implementación y comportamiento de la shell.
+- **Makefile:** automatización del proceso de compilación.
+- **Git / GitHub:** control de versiones y colaboración.
+
+### Conceptos aplicados
+
+Durante el desarrollo se han trabajado diferentes conceptos de programación de sistemas:
+
+- Creación y gestión de procesos mediante `fork()`, `execve()` y `wait()`.
 - Comunicación entre procesos mediante pipes.
-- Gestión de descriptores de archivos y redirecciones.
-- Tratamiento y gestión de señales.
-- Asignación y liberación dinámica de memoria.
-- Análisis sintáctico, tokenización e interpretación de comandos.
+- Gestión de descriptores de archivos.
+- Redirecciones y manipulación de la entrada y salida estándar.
+- Tratamiento de señales del sistema.
+- Gestión dinámica de memoria y prevención de fugas.
+- Tokenización, análisis sintáctico e interpretación de comandos.
 
 ## ⚙️ Instalación y ejecución
+
+### Requisitos
+
+- Sistema operativo Linux o entorno compatible.
+- Compilador GCC o compatible.
+- Make.
+- Biblioteca Readline.
 
 ### 1. Clonar el repositorio
 
@@ -48,59 +78,45 @@ git clone [URL_DEL_REPOSITORIO]
 cd minishell
 ```
 
-### 2. Compilar el proyecto
+### 2. Compilar
 
 ```bash
 make
 ```
 
-### 3. Ejecutar Minishell
+### 3. Ejecutar
 
 ```bash
 ./minishell
 ```
 
-Al iniciarse, aparecerá el siguiente indicador de comandos:
+Una vez iniciado, aparecerá el indicador de comandos:
 
 ```bash
 Prompt:
 ```
 
-Desde ese momento podrás ejecutar comandos como lo harías en una terminal convencional.
+Desde este momento podrás introducir comandos y utilizar las funcionalidades implementadas.
 
-### 4. Limpiar los archivos generados
+### 4. Limpieza
+
+Para eliminar los archivos objeto:
 
 ```bash
 make clean
+```
+
+Para eliminar también el ejecutable:
+
+```bash
 make fclean
 ```
 
-Para salir del programa, utiliza el comando `exit` o pulsa `Ctrl + D`.
+Para salir de Minishell, utiliza el comando `exit` o pulsa `Ctrl + D`.
 
-## ⚠️ Limitaciones conocidas
+## ⚠️ Limitaciones
 
-Aunque Minishell reproduce numerosas funcionalidades esenciales de Bash, algunas características quedan fuera del alcance de esta implementación:
+Aunque Minishell implementa gran parte de las funcionalidades esenciales de Bash, existen algunas características que quedan fuera del alcance del proyecto:
 
 - Expansión de comodines (`*`).
-- Variables temporales.
-
-## 👥 Colaboradores
-
-Proyecto desarrollado en equipo como parte del programa formativo de **42 Fundación Telefónica**.
-
-- **arivas-q**
-- **mruiz-ur**
-
-El desarrollo implicó trabajo colaborativo, resolución conjunta de problemas, integración de código, depuración y organización de diferentes módulos del programa.
-
-## 📚 Recursos y agradecimientos
-
-- Comunidad de estudiantes de 42 Málaga.
-- Manuales oficiales de Linux disponibles mediante `man`.
-- Documentación técnica y referencias del sistema.
-
-Se utilizaron herramientas de inteligencia artificial como apoyo para consultar el funcionamiento de determinados comandos, comprender algunos conceptos y mejorar la organización del código, manteniendo como referencia los requisitos de la Norminette.
-
----
-
-**Minishell — Comprendiendo qué ocurre detrás de la terminal, proceso a proceso.** 🐚
+- Variables temporales
