@@ -9,8 +9,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C-blue?style=flat-square&logo=c" />
   <img src="https://img.shields.io/badge/Platform-Linux-orange?style=flat-square&logo=linux" />
-  <img src="https://img.shields.io/badge/Build-Makefile-lightgrey?style=flat-square&logo=gnu" />
-  <img src="https://img.shields.io/badge/School-42-black?style=flat-square" />
+  <img src="https://img.shields.io/badge/Build-Makefile-lightgrey?style=flat-square&logo=cmake" />
+  <img src="https://img.shields.io/badge/School-42-black?style=flat-square&logo=42" />
 </p>
 
 ---
