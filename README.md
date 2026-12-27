@@ -9,7 +9,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C-blue?style=flat-square&logo=c" />
   <img src="https://img.shields.io/badge/Platform-Linux-orange?style=flat-square&logo=linux" />
-  <img src="https://img.shields.io/badge/School-42-black?style=flat-square&logo=42" />
+  <img src="https://img.shields.io/badge/Build-Makefile-lightgrey?style=flat-square&logo=gnu" />
+  <img src="https://img.shields.io/badge/School-42-black?style=flat-square" />
 </p>
 
 ---
@@ -118,4 +119,30 @@ Para salir de Minishell, utiliza el comando `exit` o pulsa `Ctrl + D`.
 Aunque Minishell implementa gran parte de las funcionalidades esenciales de Bash, existen algunas características que quedan fuera del alcance del proyecto:
 
 - Expansión de comodines (`*`).
-- Variables temporales
+- Variables temporales.
+
+## 👥 Colaboradores
+
+Proyecto desarrollado en equipo como parte del cursus de **42 Fundación Telefónica**.
+
+- [arivas-q](https://github.com/arivas-q)
+- [mruiz-ur](https://github.com/mruiz-ur)
+
+El desarrollo ha implicado colaboración, distribución de tareas, integración de módulos, depuración y resolución conjunta de problemas.
+
+## 📚 Recursos
+
+- Manuales del sistema mediante `man`.
+- Documentación de Linux y Unix.
+- Documentación de Bash.
+- Comunidad de estudiantes de 42 Málaga.
+
+También se utilizaron herramientas de inteligencia artificial como apoyo para consultar el funcionamiento de determinados comandos, comprender conceptos y mejorar la organización del código, manteniendo los requisitos de la Norminette como referencia.
+
+---
+
+<p align="center">
+  <strong>🐚 Minishell</strong>
+  <br>
+  <i>Entendiendo qué ocurre detrás de cada comando, proceso a proceso.</i>
+</p>
